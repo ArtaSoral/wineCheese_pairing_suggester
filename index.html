@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine & Cheese Pairing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Wine & Cheese Pairing</h1>
+            <p class="subtitle">Discover the perfect pairing for your palate</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab-button active" data-tab="wine">Select Wine</button>
+            <button class="tab-button" data-tab="cheese">Select Cheese</button>
+        </div>
+
+        <div class="content-wrapper">
+            <!-- Wine Selection Panel -->
+            <div class="selection-panel" id="wine-panel">
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="wine-search" 
+                        class="search-input" 
+                        placeholder="Search for a wine..."
+                    >
+                </div>
+                <div class="list-container" id="wine-list">
+                    <!-- Wine items will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Cheese Selection Panel -->
+            <div class="selection-panel hidden" id="cheese-panel">
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="cheese-search" 
+                        class="search-input" 
+                        placeholder="Search for a cheese..."
+                    >
+                </div>
+                <div class="list-container" id="cheese-list">
+                    <!-- Cheese items will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Pairing Results Panel -->
+            <div class="pairings-panel" id="pairings-panel">
+                <div class="empty-state">
+                    <p>Select a wine or cheese to see pairing suggestions</p>
+                </div>
+                <div class="pairings-content hidden" id="pairings-content">
+                    <!-- Pairings will be displayed here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
